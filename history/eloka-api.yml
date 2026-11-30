@@ -1,7 +1,7 @@
 url: $CONNECT_API_HEALTH_URL
 status: down
 code: 404
-responseTime: 648
-lastUpdated: 2026-11-29T23:06:27.215Z
+responseTime: 705
+lastUpdated: 2026-11-30T23:07:11.654Z
 startTime: 2025-02-07T18:26:16.112Z
 generator: Upptime <https://github.com/upptime/upptime>
