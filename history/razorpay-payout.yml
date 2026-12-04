@@ -1,7 +1,7 @@
 url: $EPS_HEALTH_URL_PREFIX/razorpay-payout
 status: down
 code: 502
-responseTime: 4016
-lastUpdated: 2026-12-03T23:11:15.424Z
+responseTime: 3874
+lastUpdated: 2026-12-04T23:08:00.526Z
 startTime: 2025-03-27T11:37:33.045Z
 generator: Upptime <https://github.com/upptime/upptime>
