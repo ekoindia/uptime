@@ -1,7 +1,7 @@
 url: $EPS_HEALTH_URL_PREFIX/zoho-crm
 status: down
 code: 502
-responseTime: 4015
-lastUpdated: 2026-12-03T23:11:40.764Z
+responseTime: 3890
+lastUpdated: 2026-12-04T23:08:25.430Z
 startTime: 2025-03-13T06:40:20.783Z
 generator: Upptime <https://github.com/upptime/upptime>
