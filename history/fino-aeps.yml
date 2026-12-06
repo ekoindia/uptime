@@ -1,7 +1,7 @@
 url: $EPS_HEALTH_URL_PREFIX/fino-aeps
 status: down
 code: 502
-responseTime: 818
-lastUpdated: 2026-12-05T23:06:44.048Z
+responseTime: 771
+lastUpdated: 2026-12-06T23:07:06.043Z
 startTime: 2025-03-27T11:37:29.489Z
 generator: Upptime <https://github.com/upptime/upptime>
