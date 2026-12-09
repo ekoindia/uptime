@@ -1,7 +1,7 @@
 url: $EPS_HEALTH_URL_PREFIX/signzy-sign-document
 status: up
 code: 200
-responseTime: 872
-lastUpdated: 2026-12-08T23:08:16.612Z
+responseTime: 809
+lastUpdated: 2026-12-09T23:08:28.130Z
 startTime: 2025-03-27T11:37:47.108Z
 generator: Upptime <https://github.com/upptime/upptime>
