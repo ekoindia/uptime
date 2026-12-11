@@ -1,7 +1,7 @@
 url: $EPS_HEALTH_URL_PREFIX/axis-payout
 status: down
 code: 502
-responseTime: 857
-lastUpdated: 2026-12-10T23:08:25.590Z
+responseTime: 907
+lastUpdated: 2026-12-11T23:08:33.187Z
 startTime: 2025-03-27T11:37:40.002Z
 generator: Upptime <https://github.com/upptime/upptime>
