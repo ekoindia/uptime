@@ -1,7 +1,7 @@
 url: $EPS_HEALTH_URL_PREFIX/fingpay-aeps
 status: down
 code: 502
-responseTime: 776
-lastUpdated: 2026-12-17T23:15:16.767Z
+responseTime: 775
+lastUpdated: 2026-12-18T23:15:19.700Z
 startTime: 2025-03-27T11:37:24.862Z
 generator: Upptime <https://github.com/upptime/upptime>
