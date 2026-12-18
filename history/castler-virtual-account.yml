@@ -1,7 +1,7 @@
 url: $EPS_HEALTH_URL_PREFIX/castler-virtual-account
 status: down
 code: 502
-responseTime: 3819
-lastUpdated: 2026-12-17T23:15:02.197Z
+responseTime: 3821
+lastUpdated: 2026-12-18T23:15:05.142Z
 startTime: 2025-03-27T11:37:43.558Z
 generator: Upptime <https://github.com/upptime/upptime>
