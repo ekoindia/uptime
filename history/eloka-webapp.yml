@@ -1,7 +1,7 @@
 url: https://ekostore.app
-status: up
-code: 200
-responseTime: 353
-lastUpdated: 2026-12-31T10:23:09.079Z
+status: degraded
+code: 504
+responseTime: 30611
+lastUpdated: 2027-01-01T01:34:05.275Z
 startTime: 2025-02-07T18:26:12.341Z
 generator: Upptime <https://github.com/upptime/upptime>
